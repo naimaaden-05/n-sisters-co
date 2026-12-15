@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N Sisters & Co</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        Timeless modestwear • N Sisters & Co
+    </div>
+
+    <header>
+        <img class="logo" src="/static/images/logo.png" alt="N Sisters & Co">
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#collection">Collections</a>
+            <a href="#marble">Coming Soon</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="marble">
+            <div>
+                <p class="eyebrow">A FIRST LOOK · COMING SOON</p>
+                <h1>The New<br>Marble Collection</h1>
+                <p>A new chapter of elegance.</p>
+
+                <a class="cta" href="https://www.instagram.com/nsistersco/">
+                    Follow for the reveal
+                </a>
+
+                <a class="secondary-link" href="#collection">
+                    Explore our current collection
+                </a>
+            </div>
+
+            <img src="/static/images/marble-collection.jpg" alt="New Marble Collection">
+        </section>
+
+        <section id="collection">
+            <p class="eyebrow">CURATED FOR YOU</p>
+            <h2>The Collection</h2>
+
+            <div class="products">
+
+                <article>
+                    <div class="photo">
+                        <img src="/static/images/black-abaya-1.jpg"
+                             data-other="/static/images/black-abaya-2.jpg"
+                             alt="Black Abaya">
+                        <button class="switch">→</button>
+                        <span class="count">1 / 2</span>
+                    </div>
+                    <h3>Black Abaya</h3>
+                </article>
+
+                <article>
+                    <div class="photo">
+                        <img src="/static/images/teal-linen-abaya-1.jpg"
+                             data-other="/static/images/teal-linen-abaya-2.jpg"
+                             alt="Teal Linen Abaya">
+                        <button class="switch">→</button>
+                        <span class="count">1 / 2</span>
+                    </div>
+                    <h3>Teal Linen Abaya</h3>
+                </article>
+
+                <article>
+                    <div class="photo">
+                        <img src="/static/images/forest-green-reversible-abaya-1.jpg"
+                             data-other="/static/images/forest-green-reversible-abaya-2.jpg"
+                             alt="Forest Green Reversible Abaya">
+                        <button class="switch">→</button>
+                        <span class="count">1 / 2</span>
+                    </div>
+                    <h3>Forest Green Reversible Abaya</h3>
+                </article>
+
+                <article>
+                    <div class="photo">
+                        <img src="/static/images/beige-brown-reversible-abaya-1.jpg"
+                             data-other="/static/images/beige-brown-reversible-abaya-2.jpg"
+                             alt="Beige and Brown Reversible Abaya">
+                        <button class="switch">→</button>
+                        <span class="count">1 / 2</span>
+                    </div>
+                    <h3>Beige & Brown Reversible Abaya</h3>
+                </article>
+
+                <article>
+                    <div class="photo">
+                        <img src="/static/images/pink-reversible-abaya-1.jpg"
+                             data-other="/static/images/pink-reversible-abaya-2.jpg"
+                             alt="Pink Reversible Abaya">
+                        <button class="switch">→</button>
+                        <span class="count">1 / 2</span>
+                    </div>
+                    <h3>Pink Reversible Abaya</h3>
+                </article>
+
+                <article>
+                    <div class="photo">
+                        <img src="/static/images/chocolate-brown-abaya-1.jpg"
+                             data-other="/static/images/chocolate-brown-abaya-2.jpg"
+                             alt="Chocolate Brown Abaya">
+                        <button class="switch">→</button>
+                        <span class="count">1 / 2</span>
+                    </div>
+                    <h3>Chocolate Brown Abaya</h3>
+                </article>
+
+                <article>
+                    <div class="photo">
+                        <img src="/static/images/ash-grey-reversible-abaya-1.jpg"
+                             data-other="/static/images/ash-grey-reversible-abaya-2.jpg"
+                             alt="Ash Grey Reversible Abaya">
+                        <button class="switch">→</button>
+                        <span class="count">1 / 2</span>
+                    </div>
+                    <h3>Ash Grey Reversible Abaya</h3>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        N SISTERS & CO
+        <p>Timeless elegance. Effortless modesty.</p>
+        <a href="https://www.instagram.com/nsistersco/">
+            @nsistersco
+        </a>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.switch').forEach(button => {
+            button.addEventListener('click', () => {
+                const box = button.parentElement;
+                const img = box.querySelector('img');
+                const old = img.getAttribute('src');
+
+                img.src = img.dataset.other;
+                img.dataset.other = old;
+
+                const count = box.querySelector('.count');
+
+                count.textContent =
+                    count.textContent === '1 / 2' ? '2 / 2' : '1 / 2';
+
+                button.textContent =
+                    count.textContent === '1 / 2' ? '→' : '←';
+            });
+        });
+    </script>
+
+</body>
+</html>
