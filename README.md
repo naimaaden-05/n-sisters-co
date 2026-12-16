@@ -1,48 +1,50 @@
 
-# N Sisters & Co – Inventory Management System
+# N Sisters & Co
+
+A responsive e-commerce catalogue for N Sisters & Co,
+a modest fashion brand specialising in elegant,
+versatile and affordable abayas.
+
+## Features
+
+- Interactive 3D product carousel
+- Responsive mobile and desktop design
+- Product search, filtering and sorting
+- Product galleries
+- Size and quantity selection
+- Stock availability indicators
+- Persistent wishlist and shopping bag
+- Instagram order enquiries
+- Private inventory management dashboard
+- Automated software testing
+- Continuous integration
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- SQLite
+- Git and GitHub
+- GitHub Actions
 
 ## Project Overview
 
-An ongoing personal project for N Sisters & Co, an abaya business run by my sister and me.
+The project combines front-end development,
+back-end programming, database management and
+responsive web design to support a real fashion
+business.
 
-The aim is to develop a modern website and inventory management system to improve product organisation, stock management and sales tracking.
+## Run Locally
 
-## Technologies Used
+Run `python3 app.py` and visit
+http://127.0.0.1:5017.
 
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
-- SQLite (planned)
+## Current Status
 
-## Current Features
+The website supports product browsing, inventory
+management and customer order enquiries.
 
-- Responsive boutique website
-- Product collection displaying seven abayas
-- Interactive product image galleries
-- Upcoming collection showcase
-- Flask backend
-
-## Planned Features
-
-- Product prices and sizes
-- Inventory database
-- Admin dashboard
-- Stock management
-- Low-stock alerts
-- Sales tracking
-- Secure admin authentication
-
-## Development Progress
-
-Version 1: Initial website and product collection completed.
-
-This project is currently under development as part of my personal portfolio alongside my Computer Science degree at Aston University.
-
-## Learning Objectives
-
-- Full-stack web development
-- Database management
-- Git and version control
-- Software development for real business needs 
+Stock availability is illustrative for demonstration
+purposes. Online payments are not currently enabled.

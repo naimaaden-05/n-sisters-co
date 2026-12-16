@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>N Sisters & Co | Abayas</title>
+    <link rel="stylesheet" href="static/style.css?v=7">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#shop">Collection</a>
+            <a href="#about">Our Story</a>
+        </nav>
+
+        <img src="static/images/logo.webp" alt="N Sisters & Co">
+
+        <div>
+            <button id="wish" aria-label="Wishlist">♡</button>
+            <button id="bag">Bag (0)</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div>
+                <small>COMING SOON</small>
+                <h1>The New<br>Marble Collection</h1>
+                <a href="#edit">Explore the current collection ↓</a>
+            </div>
+        </section>
+
+        <section id="edit">
+            <small>01 / NINE STYLES</small>
+            <h2>The Colour Palette</h2>
+
+            <div id="stage"></div>
+
+            <div class="line">
+                <button id="prev" aria-label="Previous shade">←</button>
+                <button id="nameplate"></button>
+                <button id="next" aria-label="Next shade">→</button>
+            </div>
+
+            <p id="palette-price"></p>
+            <div id="dots"></div>
+        </section>
+
+        <section id="shop">
+            <small>02 / ALL NINE PIECES</small>
+            <h2>The Collection</h2>
+
+            <div class="shop-tools">
+                <label>
+                    Search
+                    <input id="search" type="search" placeholder="Search abayas">
+                </label>
+
+                <label>
+                    Style
+                    <select id="filter">
+                        <option value="all">All styles</option>
+                        <option value="reversible">Reversible</option>
+                        <option value="linen">Linen</option>
+                        <option value="other">Other styles</option>
+                    </select>
+                </label>
+
+                <label>
+                    Size
+                    <select id="size-filter">
+                        <option value="all">All sizes</option>
+                        <option>52</option>
+                        <option>54</option>
+                        <option>56</option>
+                        <option>58</option>
+                        <option>60</option>
+                    </select>
+                </label>
+
+                <label>
+                    Sort
+                    <select id="sort">
+                        <option value="default">Collection order</option>
+                        <option value="low">Price: low to high</option>
+                        <option value="high">Price: high to low</option>
+                    </select>
+                </label>
+
+                <label class="availability-filter">
+                    <input type="checkbox" id="available-only">
+                    Hide sold-out pieces
+                </label>
+
+                <button id="clear-filters">Clear filters</button>
+            </div>
+
+            <p id="results" role="status"></p>
+            <p id="stock-notice" hidden></p>
+            <div id="grid"></div>
+        </section>
+
+        <section id="about">
+            <small>03 / OUR STORY</small>
+            <h2>Behind N Sisters &amp; Co</h2>
+
+            <p>
+                N Sisters &amp; Co was founded by two sisters who recognised
+                a gap in the modest fashion market. With a shared passion
+                for abayas, we were inspired to create something different —
+                reversible abayas that combine elegance, versatility
+                and affordability.
+            </p>
+
+            <p>
+                Our vision was to offer women two looks in one, without
+                compromising on style or quality. We believe that beautiful,
+                modest fashion should be accessible, and that luxury
+                doesn't always have to come with a luxury price tag.
+            </p>
+
+            <p>
+                Every collection reflects our passion for timeless modesty,
+                individuality and effortless elegance.
+            </p>
+
+            <p class="signature">
+                Two sisters. One vision. Endless versatility.
+            </p>
+
+            <a href="https://www.instagram.com/nsistersco/">
+                Discover our journey ↗
+            </a>
+        </section>
+
+        <section id="information">
+            <h2>Customer information</h2>
+
+            <div class="info-grid">
+                <details>
+                    <summary>Size guide</summary>
+                    <p id="size-guide"></p>
+                </details>
+
+                <details>
+                    <summary>Delivery</summary>
+                    <p id="delivery"></p>
+                </details>
+
+                <details>
+                    <summary>Returns</summary>
+                    <p id="returns"></p>
+                </details>
+
+                <details>
+                    <summary>How do I order?</summary>
+                    <p>
+                        Choose your abaya and size, add it to your bag and
+                        copy your enquiry to send us on Instagram.
+                        An enquiry does not reserve stock or take payment.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>What is a reversible abaya?</summary>
+                    <p>
+                        A reversible abaya gives you two looks in one piece.
+                        View both photographs on each reversible abaya's
+                        product page to explore the two sides.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Need help?</summary>
+                    <p>
+                        Contact N Sisters &amp; Co on Instagram for sizing,
+                        availability or any other questions.
+                    </p>
+
+                    <a href="https://www.instagram.com/nsistersco/"
+                       class="contact-link">
+                        Message us on Instagram ↗
+                    </a>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>N SISTERS &amp; CO</span>
+
+        <nav aria-label="Footer">
+            <a href="#about">Our story</a>
+            <a href="#information">Customer information</a>
+            <a href="https://www.instagram.com/nsistersco/">Instagram ↗</a>
+        </nav>
+    </footer>
+
+    <dialog aria-labelledby="heading">
+        <form method="dialog">
+            <button aria-label="Close">×</button>
+        </form>
+
+        <div id="panel"></div>
+    </dialog>
+
+    <script src="static/catalog.js?v=7"></script>
+    <script src="static/shop.js?v=7"></script>
+</body>
+</html>
